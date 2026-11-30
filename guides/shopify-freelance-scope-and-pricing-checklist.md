@@ -53,6 +53,25 @@ Specify what must be delivered for approval, where feedback arrives, how long th
 7. **Price and payment:** Currency, VAT treatment, deposit and final milestone.
 8. **Acceptance and next step:** One explicit decision and contact route.
 
+## 7. Try a complete, editable example
+
+**[Download the free collection-page refresh project (JSON)](examples/form-figure-shopify-collection-refresh.json)** — a fictional example you can load into the [free FORM / FIGURE editor](https://form-figure-tilbudsbygger-88i3yq.v2.appdeploy.ai/?utm_source=github&utm_medium=shopify_example&utm_campaign=form_figure_collection_refresh). Open the JSON file on GitHub, use **Download raw file**, then select **Åpne prosjekt** (Open project) in the editor. No account or purchase is required. The app interface is Norwegian; the example's project scope is in English.
+
+The example covers one existing collection template, responsive states, navigation to up to three collections, two consolidated revision rounds and handover. It includes exclusions, client responsibilities and change-control wording. All names and prices are illustrative; change the issue date, tax settings and terms before using it for a real customer.
+
+| Example calculation | NOK |
+| --- | ---: |
+| Deliverables subtotal | 22,000 |
+| Illustrative discount | −2,000 |
+| Fee excluding VAT | 20,000 |
+| Example VAT (25%) | 5,000 |
+| Total | 25,000 |
+| 30% deposit on total | 7,500 |
+| Effective fee / hour (28 hours) | 714 |
+| Estimated contribution after internal labour (28 × 450) | 7,400 |
+
+The contribution figure is not net profit: other project expenses, taxes and overhead may apply. In the live editor the example imports and exports to a customer HTML offer without exposing the internal hourly cost or estimated contribution. Keep those internal figures in your own project file rather than sending the JSON to a client.
+
 ## Optional tool: FORM / FIGURE
 
 If you'd rather assemble the scope, hours and quote in one browser-based workspace, **[try the free Norwegian-language FORM / FIGURE demo](https://form-figure-tilbudsbygger-88i3yq.v2.appdeploy.ai/)**. The **[FORM / FIGURE Professional Pack ($19, one-time download)](https://tindeth.gumroad.com/l/form-figure-professional-pack?wanted=true&utm_source=github&utm_medium=shopify_scope_guide&utm_campaign=form_figure_launch)** adds a locally usable offline builder, three editable examples, six client email templates, a checklist and a pricing guide.

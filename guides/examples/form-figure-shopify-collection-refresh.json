@@ -1,0 +1,43 @@
+{
+  "format": "form-figure-quote-v1",
+  "version": 1,
+  "fields": {
+    "studio": "Example Studio (fictional)",
+    "client": "Example Merchant (fictional)",
+    "project": "Shopify collection-page refresh",
+    "description": "Refresh one existing collection template and related navigation for an existing Shopify store. The merchant supplies approved copy, product data and access.",
+    "email": "",
+    "org": "",
+    "issued": "2026-11-30",
+    "valid": "14",
+    "vat": "25",
+    "discount": "2000",
+    "deposit": "30",
+    "hours": "28",
+    "hourcost": "450",
+    "scope": "One existing theme; one collection template and mobile/desktop states; navigation to up to 3 existing collections; up to 2 consolidated revision rounds. Excludes copywriting, product data cleanup, paid themes/apps, new custom integrations and ongoing maintenance. New requests require a separate written estimate.",
+    "terms": "Illustrative example only; update date, tax treatment and terms before use. 30% deposit on acceptance and remaining 70% on agreed delivery. Merchant provides access and final approval; publish only with merchant permission."
+  },
+  "items": [
+    {
+      "label": "Scope, kickoff and acceptance criteria",
+      "qty": 1,
+      "price": 3600
+    },
+    {
+      "label": "Collection template and responsive design",
+      "qty": 1,
+      "price": 10800
+    },
+    {
+      "label": "Navigation and three existing collection links",
+      "qty": 1,
+      "price": 4800
+    },
+    {
+      "label": "Quality check, two review rounds and handover",
+      "qty": 1,
+      "price": 2800
+    }
+  ]
+}

@@ -89,6 +89,14 @@ A fixed-fee project should not turn into an unlimited list of extra requests. Ke
 
 The change order is **not** a replacement quote or an instruction to bill the original work twice. Keep its editable JSON private; export the separate customer HTML offer and obtain written approval before beginning. The free editor requires no account or purchase.
 
+### Ask for a decision on the extra work
+
+Copy the following message into your own email or existing client channel after exporting the separate change order. The numbers below match the fictional filter example; replace them and attach the actual offer before sending.
+
+> Hi [name], the additional collection filter is outside the original agreed scope. I've attached a separate change order for NOK 6,000 excluding example VAT (NOK 7,500 total), including responsive testing and one consolidated review round. It assumes the current theme supports the requested filter. If it does not, I'll confirm a revised scope before proceeding. The original quote remains unchanged. Please reply to confirm the attached change order and its payment terms, or let me know if you'd prefer to keep the original scope. I'll confirm the updated delivery date after approval.
+
+Keep the dated customer approval with the separate change order. If the client declines, do not add the feature or its fee to the original quote. If the theme assumption fails, pause just the additional work and agree a revised estimate; do not silently extend the original price. This is an example workflow, not legal or tax advice.
+
 ## Optional tool: FORM / FIGURE
 
 If you'd rather assemble the scope, hours and quote in one browser-based workspace, **[try the free Norwegian-language FORM / FIGURE demo](https://form-figure-tilbudsbygger-88i3yq.v2.appdeploy.ai/)**. The **[FORM / FIGURE Professional Pack ($19, one-time download)](https://tindeth.gumroad.com/l/form-figure-professional-pack?wanted=true&utm_source=github&utm_medium=shopify_scope_guide&utm_campaign=form_figure_launch)** adds a locally usable offline builder, three editable examples, six client email templates, a checklist and a pricing guide.

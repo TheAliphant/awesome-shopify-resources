@@ -1,0 +1,26 @@
+{
+  "format": "form-figure-quote-v1",
+  "version": 1,
+  "fields": {
+    "studio": "Eksempelstudio (fiktivt)",
+    "client": "Eksempelbutikk (fiktiv)",
+    "project": "Tilleggsarbeid 01 – Shopify-filter",
+    "description": "Separat endringsordre til et eksisterende, avtalt prosjekt. Kunden ønsker et ekstra produktfilter i den eksisterende kolleksjonsmalen. Opprinnelig tilbud og godkjent omfang endres ikke.",
+    "email": "",
+    "org": "",
+    "issued": "2026-12-01",
+    "valid": "14",
+    "vat": "25",
+    "discount": "0",
+    "deposit": "50",
+    "hours": "6",
+    "hourcost": "450",
+    "scope": "Ett ekstra filter basert på eksisterende produktdata, mobil- og desktopkontroll, én samlet korrekturrunde. Forutsetter støtte i eksisterende tema. Nye apper, datarydding og andre malendringer er ikke inkludert. Hvis forutsetningen ikke holder, avtales nytt omfang før arbeid.",
+    "terms": "Fiktivt regneeksempel; tilpass dato, MVA og betalingsvilkår. Dette er kun tillegg til opprinnelig prosjekt, ikke en ny pris for hele prosjektet. Arbeidet starter først etter skriftlig godkjenning. Eksempel: 50 % ved godkjenning, 50 % ved avtalt levering."
+  },
+  "items": [
+    {"label": "Avklare filter og teknisk forutsetning", "qty": 1, "price": 1200},
+    {"label": "Implementere ett filter i eksisterende mal", "qty": 1, "price": 3600},
+    {"label": "Responsiv kontroll og én korrekturrunde", "qty": 1, "price": 1200}
+  ]
+}

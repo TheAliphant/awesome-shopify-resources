@@ -72,6 +72,23 @@ The example covers one existing collection template, responsive states, navigati
 
 The contribution figure is not net profit: other project expenses, taxes and overhead may apply. In the live editor the example imports and exports to a customer HTML offer without exposing the internal hourly cost or estimated contribution. Keep those internal figures in your own project file rather than sending the JSON to a client.
 
+## 8. Price a change request without reopening the original quote
+
+A fixed-fee project should not turn into an unlimited list of extra requests. Keep the agreed project and its price intact; prepare a **separate change order** describing the request, the dependency, the incremental price, and when the additional work may begin.
+
+**[Free editable change order (Norwegian JSON)](examples/form-figure-shopify-endringsordre.json)** — open the file on GitHub and use Download raw file, then select **Åpne prosjekt** in the [free editor](https://form-figure-tilbudsbygger-88i3yq.v2.appdeploy.ai/?utm_source=github&utm_medium=change_order_example&utm_campaign=form_figure_scope_change). This fictional follow-on example covers one additional Shopify collection filter using existing product data, responsive testing and one review round. It explicitly excludes new apps and data cleanup; if the theme does not support the filter, agree a new scope before proceeding.
+
+| Incremental calculation (illustrative, not market rates) | NOK |
+| --- | ---: |
+| Additional fee excluding VAT | 6,000 |
+| Example VAT (25%) | 1,500 |
+| Additional total | 7,500 |
+| Example 50% deposit on additional total | 3,750 |
+| Effective gross fee per hour (6 hours) | 1,000 |
+| Contribution after internal labour (6 × 450; not net profit) | 3,300 |
+
+The change order is **not** a replacement quote or an instruction to bill the original work twice. Keep its editable JSON private; export the separate customer HTML offer and obtain written approval before beginning. The free editor requires no account or purchase.
+
 ## Optional tool: FORM / FIGURE
 
 If you'd rather assemble the scope, hours and quote in one browser-based workspace, **[try the free Norwegian-language FORM / FIGURE demo](https://form-figure-tilbudsbygger-88i3yq.v2.appdeploy.ai/)**. The **[FORM / FIGURE Professional Pack ($19, one-time download)](https://tindeth.gumroad.com/l/form-figure-professional-pack?wanted=true&utm_source=github&utm_medium=shopify_scope_guide&utm_campaign=form_figure_launch)** adds a locally usable offline builder, three editable examples, six client email templates, a checklist and a pricing guide.

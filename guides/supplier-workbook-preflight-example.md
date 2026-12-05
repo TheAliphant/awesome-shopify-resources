@@ -24,6 +24,10 @@ When you open the CSV in a spreadsheet app, import SKU and barcode columns as **
 
 Shopify’s [current official product CSV guide](https://help.shopify.com/en/manual/products/import-export/using-csv) explains that variant-related updates also need the corresponding option fields. Review the current template before a small controlled test; never use the table above as an import file.
 
+### If you use Matrixify
+
+An OK Dry Run is not proof that the intended variant was matched. Matrixify documents that [forced SKU matching](https://matrixify.app/tutorials/force-to-identify-shopify-products-by-variants/) can affect every variant with that SKU; [Dry Run](https://matrixify.app/documentation/matrixify-import-export-job-options/) primarily checks structure and format without changing the store. Keep pasted identifiers as literal text, compare against a fresh export, and hold rows with zero or multiple matches. Where you can verify an exact existing variant, use its exported variant ID. The numeric-formatted example above has not been tested against a live Matrixify import.
+
 ### Free variant comparison for the next step
 
 [Download Variant Guard (one offline HTML file)](./assets/variant-guard.html). Use GitHub’s **Download raw file** button to save it, then open it on your device. The tool sends nothing and requires neither a store login nor a purchase. Try the synthetic demo: one product row matches exactly, one changed option value is held, and one SKU that has lost leading zeroes is held.

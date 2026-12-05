@@ -24,4 +24,10 @@ When you open the CSV in a spreadsheet app, import SKU and barcode columns as **
 
 Shopify’s [current official product CSV guide](https://help.shopify.com/en/manual/products/import-export/using-csv) explains that variant-related updates also need the corresponding option fields. Review the current template before a small controlled test; never use the table above as an import file.
 
+### Free variant comparison for the next step
+
+[Download Variant Guard (one offline HTML file)](./assets/variant-guard.html). Use GitHub’s **Download raw file** button to save it, then open it on your device. The tool sends nothing and requires neither a store login nor a purchase. Try the synthetic demo: one product row matches exactly, one changed option value is held, and one SKU that has lost leading zeroes is held.
+
+This comparison does not edit a CSV, validate every column, or predict what Shopify will do. Check the current official instructions and verify a small subset before a production import.
+
 **Optional paid companion:** [Before You Import ($12, one-time)](https://tindeth.gumroad.com/l/supplier-workbook-preflight?utm_source=github&utm_medium=owned_resources&utm_campaign=supplier_preflight&utm_content=free_three_row_example) has a verified ten-row synthetic example, six short sections and the copyable variant, change-log and release templates. **Disclosure:** the maintainer’s Teust/Tindeth account sells the companion. This free exercise works on its own and is not Shopify-endorsed.

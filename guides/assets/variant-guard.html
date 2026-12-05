@@ -65,15 +65,21 @@ function indexCsv(text,label) {
   if(!entries.length)throw Error(label+': found no product or variant rows.');
   return {entries,opts};
 }
+function optionIdentity(r) {
+  // Variant option values define a tuple within a handle. A blank Option1
+  // is not sufficient to identify a variant.
+  return r.id&&r.pairs[0][1] ? JSON.stringify([r.id,...r.pairs.map(p=>p[1])]) : null;
+}
 function signatures(rows) {
-  const handles=new Map(), skus=new Map(), numeric=new Map(), identities=new Map();
+  const handles=new Map(), skus=new Map(), numeric=new Map(), identities=new Map(), optionTuples=new Map();
   const add=(m,k,r)=>{if(!m.has(k))m.set(k,[]);m.get(k).push(r);};
   rows.forEach(r=>{
     add(handles,r.id,r);
+    const optionKey=optionIdentity(r);if(optionKey)add(optionTuples,optionKey,r);
     if(r.id&&r.code)add(identities,JSON.stringify([r.id,r.code]),r);
     if(r.code){add(skus,r.code,r);if(/^\d+$/.test(r.code))add(numeric,r.code.replace(/^0+(?=\d)/,''),r);}
   });
-  return {handles,skus,numeric,identities};
+  return {handles,skus,numeric,identities,optionTuples};
 }
 function review(a,b) {
   const current=indexCsv(a,'Current export'), incoming=indexCsv(b,'Proposed import');
@@ -84,6 +90,10 @@ function review(a,b) {
   incoming.entries.forEach(r=>{
     if(!r.id){flag(r,'HOLD','Missing product handle.');return;}
     if(incoming.opts[0].includes(-1)){flag(r,'HOLD','SKU import lacks an Option1 name or value column. Shopify can remove variant options.');return;}
+    const optionKey=optionIdentity(r);
+    if(optionKey&&(I.optionTuples.get(optionKey)||[]).length>1){flag(r,'HOLD','More than one proposed row uses the same handle and option values. Resolve the duplicate variant tuple before importing.');return;}
+    const optionMatches=optionKey?(C.optionTuples.get(optionKey)||[]):[];
+    if(optionMatches.length>1){flag(r,'HOLD','More than one current row uses the same handle and option values. Verify the original export and intended variant.');return;}
     if(!r.code){flag(r,'REVIEW','Blank SKU: compare the complete option tuple manually.');return;}
     const k=JSON.stringify([r.id,r.code]), currentSame=C.identities.get(k)||[];
     if((I.identities.get(k)||[]).length!==1||currentSame.length>1){flag(r,'HOLD','Duplicate handle/SKU in one of the files. Not enough information to pair variants.');return;}
@@ -96,6 +106,7 @@ function review(a,b) {
     }
     const alt=/^\d+$/.test(r.code) ? (C.numeric.get(r.code.replace(/^0+(?=\d)/,''))||[]).filter(x=>x.id===r.id&&x.code!==r.code) : [];
     if(alt.length){flag(r,'HOLD','Digits match an existing SKU but leading zeros differ. Confirm the intended identifier; do not auto-pad.');return;}
+    if(optionMatches.length===1&&optionMatches[0].code!==r.code){flag(r,'HOLD','This option tuple already belongs to a different SKU in the current export. Verify whether an identifier change is intended.');return;}
     if(C.skus.has(r.code)){flag(r,'REVIEW','Exact SKU is present under a different product handle in the current export. Verify intended product.');return;}
     flag(r,'REVIEW',C.handles.has(r.id)?'Existing handle, unmatched SKU. Could be a new variant or changed SKU.':'New handle in this export. Verify whether a new product is intended.');
   });

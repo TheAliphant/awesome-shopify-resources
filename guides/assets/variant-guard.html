@@ -51,13 +51,16 @@ function indexCsv(text,label) {
   const col=(...names)=>h.findIndex(x=>names.includes(x));
   const handle=col('handle','url handle'), sku=col('variant sku','sku');
   const image=col('image src','product image url','image url');
+  const imageOnlyFields=new Set([handle,image,col('image position','image order'),col('image alt text','image alt')]);
   const opts=[1,2,3].map(i=>[col('option'+i+' name'),col('option'+i+' value')]);
   if(handle<0||sku<0)throw Error(label+': expected an English Shopify product CSV with Handle (or URL handle) and Variant SKU (or SKU).');
   const entries=[];
   lines.forEach((a,j)=>{
     if(a.length!==h.length)throw Error(label+': data record '+(j+1)+' has '+a.length+' fields, expected '+h.length+'.');
     const at=(i)=>i<0?'':a[i];
-    if(at(image)&&!at(sku)&&opts.every(([k,v])=>!at(k)&&!at(v)))return;
+    // Additional product image rows may contain handle, URL, position and alt text only.
+    // Keep rows carrying title, price or other product data in the review instead of hiding them.
+    if(at(image)&&a.every((value,i)=>!value.trim()||imageOnlyFields.has(i)))return;
     const id=at(handle), code=at(sku);
     const pairs=opts.map(([k,v])=>[at(k),at(v)]);
     entries.push({id,code,pairs,record:j+1});

@@ -90,6 +90,7 @@ function review(a,b) {
   incoming.entries.forEach(r=>{
     if(!r.id){flag(r,'HOLD','Missing product handle.');return;}
     if(incoming.opts[0].includes(-1)){flag(r,'HOLD','SKU import lacks an Option1 name or value column. Shopify can remove variant options.');return;}
+    if(!r.pairs[0][0].trim()||!r.pairs[0][1].trim()){flag(r,'HOLD','Missing Option1 name or value in proposed row. Verify the full variant identity.');return;}
     const optionKey=optionIdentity(r);
     if(optionKey&&(I.optionTuples.get(optionKey)||[]).length>1){flag(r,'HOLD','More than one proposed row uses the same handle and option values. Resolve the duplicate variant tuple before importing.');return;}
     const optionMatches=optionKey?(C.optionTuples.get(optionKey)||[]):[];
@@ -99,6 +100,7 @@ function review(a,b) {
     if((I.identities.get(k)||[]).length!==1||currentSame.length>1){flag(r,'HOLD','Duplicate handle/SKU in one of the files. Not enough information to pair variants.');return;}
     if(currentSame.length===1){
       const from=currentSame[0].pairs;
+      if(!from[0][0].trim()||!from[0][1].trim()){flag(r,'HOLD','Missing Option1 name or value in current export. Verify the full variant identity.');return;}
       const changed=r.pairs.map((pair,i)=>[i+1,pair,from[i]]).filter(x=>x[1][1]!==x[2][1]);
       if(changed.length){flag(r,'HOLD','Option value differs or is missing ('+changed.map(x=>'Option'+x[0]).join(', ')+'). Shopify warns changed option values can create new variant IDs.');return;}
       if(r.pairs.some((p,i)=>p[0]!==from[i][0])){flag(r,'REVIEW','Option name differs or is blank. Check your original export and intended change.');return;}
@@ -124,13 +126,15 @@ function display(a,b,label){
     const rs=review(a,b);
     const ct=rs.reduce((m,r)=>(m[r.kind]=(m[r.kind]||0)+1,m),{});
     el('status').textContent=label+': '+(ct.HOLD||0)+' hold · '+(ct.REVIEW||0)+' review · '+(ct.MATCH||0)+' exact identity matches.';
-    for(const r of rs.slice(0,200)){
+    const priority={HOLD:0,REVIEW:1,MATCH:2};
+    const ordered=rs.slice().sort((a,b)=>priority[a.kind]-priority[b.kind]||a.row-b.row);
+    for(const r of ordered.slice(0,200)){
       const li=document.createElement('li'), label=document.createElement('span');
       label.className='key '+r.kind.toLowerCase();
       label.textContent=r.kind+' · DATA RECORD '+r.row+' · '+(r.handle||'—')+' / '+(r.sku||'—')+'  ';
       li.append(label,document.createTextNode(r.message)); el('result').append(li);
     }
-    if(rs.length>200){const notice=document.createElement('li');notice.textContent='First 200 results shown. Split into smaller groups by complete product handle for a detailed review.'; el('result').append(notice);}
+    if(rs.length>200){const notice=document.createElement('li');notice.textContent='Up to 200 results shown, with holds and reviews first. Split into smaller groups by complete product handle for a detailed review.'; el('result').append(notice);}
   }catch(e){el('status').textContent=e.message;}
 }
 el('demo').addEventListener('click',()=>display(sampleCurrent,sampleCandidate,'Synthetic example'));

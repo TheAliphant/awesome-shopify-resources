@@ -2,10 +2,10 @@
   "format": "form-figure-quote-v1",
   "version": 1,
   "fields": {
-    "studio": "Eksempelstudio (fiktivt)",
-    "client": "Eksempelbutikk (fiktiv)",
-    "project": "Tilleggsarbeid 01 – Shopify-filter",
-    "description": "Separat endringsordre til et eksisterende, avtalt prosjekt. Kunden ønsker et ekstra produktfilter i den eksisterende kolleksjonsmalen. Opprinnelig tilbud og godkjent omfang endres ikke.",
+    "studio": "Example Studio (fictional)",
+    "client": "Example Merchant (fictional)",
+    "project": "Change order 01 — Shopify filter",
+    "description": "Separate change order for an existing agreed project. The client requests an additional product filter in the existing collection template. The original proposal and approved scope remain unchanged.",
     "email": "",
     "org": "",
     "issued": "2026-12-01",
@@ -15,12 +15,25 @@
     "deposit": "50",
     "hours": "6",
     "hourcost": "450",
-    "scope": "Ett ekstra filter basert på eksisterende produktdata, mobil- og desktopkontroll, én samlet korrekturrunde. Forutsetter støtte i eksisterende tema. Nye apper, datarydding og andre malendringer er ikke inkludert. Hvis forutsetningen ikke holder, avtales nytt omfang før arbeid.",
-    "terms": "Fiktivt regneeksempel; tilpass dato, MVA og betalingsvilkår. Dette er kun tillegg til opprinnelig prosjekt, ikke en ny pris for hele prosjektet. Arbeidet starter først etter skriftlig godkjenning. Eksempel: 50 % ved godkjenning, 50 % ved avtalt levering."
+    "scope": "One additional filter using existing product data, mobile and desktop checks, and one consolidated revision round. Assumes support in the existing theme. New apps, data cleanup and other template changes are excluded. If that assumption is not met, agree a revised scope before starting.",
+    "terms": "Fictional worked example; adapt the date, tax treatment and payment terms. This covers additional work only, not a new price for the whole project. Work starts after written approval. Example: 50% on approval, 50% on agreed delivery.",
+    "currency": "NOK"
   },
   "items": [
-    {"label": "Avklare filter og teknisk forutsetning", "qty": 1, "price": 1200},
-    {"label": "Implementere ett filter i eksisterende mal", "qty": 1, "price": 3600},
-    {"label": "Responsiv kontroll og én korrekturrunde", "qty": 1, "price": 1200}
+    {
+      "label": "Confirm filter scope and technical prerequisites",
+      "qty": 1,
+      "price": 1200
+    },
+    {
+      "label": "Implement one filter in the existing template",
+      "qty": 1,
+      "price": 3600
+    },
+    {
+      "label": "Responsive QA and one revision round",
+      "qty": 1,
+      "price": 1200
+    }
   ]
 }

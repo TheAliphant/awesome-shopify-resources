@@ -55,7 +55,7 @@ Specify what must be delivered for approval, where feedback arrives, how long th
 
 ## 7. Try a complete, editable example
 
-**[Download the free collection-page refresh project (JSON)](examples/form-figure-shopify-collection-refresh.json)** — a fictional example you can load into the [free FORM / FIGURE editor](https://form-figure-tilbudsbygger-88i3yq.v2.appdeploy.ai/?utm_source=github&utm_medium=shopify_example&utm_campaign=form_figure_collection_refresh). Open the JSON file on GitHub, use **Download raw file**, then select **Åpne prosjekt** (Open project) in the editor. No account or purchase is required. The app interface is Norwegian; the example's project scope is in English.
+**[Download the free collection-page refresh project (JSON)](examples/form-figure-shopify-collection-refresh.json)** — a fictional example you can load into the [free FORM / FIGURE editor](https://form-figure-tilbudsbygger-88i3yq.v2.appdeploy.ai/?utm_source=github&utm_medium=shopify_example&utm_campaign=form_figure_collection_refresh). Open the JSON file on GitHub, use **Download raw file**, then select **Open project** in the editor. No account or purchase is required. The editor and project scope are in English; the illustrative amounts are in NOK.
 
 The example covers one existing collection template, responsive states, navigation to up to three collections, two consolidated revision rounds and handover. It includes exclusions, client responsibilities and change-control wording. All names and prices are illustrative; change the issue date, tax settings and terms before using it for a real customer.
 
@@ -76,7 +76,7 @@ The contribution figure is not net profit: other project expenses, taxes and ove
 
 A fixed-fee project should not turn into an unlimited list of extra requests. Keep the agreed project and its price intact; prepare a **separate change order** describing the request, the dependency, the incremental price, and when the additional work may begin.
 
-**[Free editable change order (Norwegian JSON)](examples/form-figure-shopify-endringsordre.json)** — open the file on GitHub and use Download raw file, then select **Åpne prosjekt** in the [free editor](https://form-figure-tilbudsbygger-88i3yq.v2.appdeploy.ai/?utm_source=github&utm_medium=change_order_example&utm_campaign=form_figure_scope_change). This fictional follow-on example covers one additional Shopify collection filter using existing product data, responsive testing and one review round. It explicitly excludes new apps and data cleanup; if the theme does not support the filter, agree a new scope before proceeding.
+**[Free editable change order (English project, NOK example)](examples/form-figure-shopify-endringsordre.json)** — open the file on GitHub and use Download raw file, then select **Open project** in the [free editor](https://form-figure-tilbudsbygger-88i3yq.v2.appdeploy.ai/?utm_source=github&utm_medium=change_order_example&utm_campaign=form_figure_scope_change). This fictional follow-on example covers one additional Shopify collection filter using existing product data, responsive testing and one review round. It explicitly excludes new apps and data cleanup; if the theme does not support the filter, agree a new scope before proceeding.
 
 | Incremental calculation (illustrative, not market rates) | NOK |
 | --- | ---: |

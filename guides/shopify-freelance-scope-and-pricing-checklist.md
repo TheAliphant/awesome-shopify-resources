@@ -99,6 +99,6 @@ Keep the dated customer approval with the separate change order. If the client d
 
 ## Optional tool: FORM / FIGURE
 
-If you'd rather assemble the scope, hours and quote in one browser-based workspace, **[try the free Norwegian-language FORM / FIGURE demo](https://form-figure-tilbudsbygger-88i3yq.v2.appdeploy.ai/)**. The **[FORM / FIGURE Professional Pack ($19, one-time download)](https://tindeth.gumroad.com/l/form-figure-professional-pack?wanted=true&utm_source=github&utm_medium=shopify_scope_guide&utm_campaign=form_figure_launch)** adds a locally usable offline builder, three editable examples, six client email templates, a checklist and a pricing guide.
+If you'd rather assemble the scope, hours and quote in one browser-based workspace, **[try the free English-language FORM / FIGURE demo](https://form-figure-tilbudsbygger-88i3yq.v2.appdeploy.ai/)**. The **[FORM / FIGURE Professional Pack ($19, one-time download)](https://tindeth.gumroad.com/l/form-figure-professional-pack?wanted=true&utm_source=github&utm_medium=shopify_scope_guide&utm_campaign=form_figure_launch)** adds a locally usable offline builder, three editable examples, six client email templates, a checklist and a pricing guide.
 
 **Commercial disclosure:** FORM / FIGURE is sold by the repository maintainer's Teust/Tindeth seller account. No affiliation with or endorsement by Shopify is implied. The checklist above is free to read and use without buying anything.
